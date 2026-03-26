@@ -1,0 +1,13 @@
+body{
+	background: hotpink;
+	color: white;
+	font-family: century gothic;
+}
+
+
+/*titulo con otro tipo de letra*/
+
+h1{font-family: courier}
+
+/*El parrafo #2 que es el del
+diablo,ponerlo en negritas y cursiva*/
